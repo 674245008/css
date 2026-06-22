@@ -1,0 +1,78 @@
+body {
+    background-color: rgb(255, 146, 204);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+header { 
+background-color:rgb(90, 253, 199);
+margin-left: -10px;
+margin-right: -10px;
+
+}
+
+.container{
+    display: flex;
+}
+.link a {
+    color:darkorange ;
+    font-size: 20px;
+    font-weight: 400;
+}
+.icon img{
+    height: 30px;
+}
+.profile {
+    background-color: rgb(59, 217, 245);
+    margin: 10px;
+    width: 300px;
+    padding: 10px;
+    color: crimson;
+    font-weight: bold;
+    font-size: 20px;
+}
+    #about-me{
+        display: flex;
+    }
+    .pic img{
+        width: 500px;
+        border-radius: 8px;
+        box-shadow: 0px 10px 20px rgb(73, 80, 94);
+        
+    }
+    h1 {
+        color: darkviolet;
+        font-size: 50px;
+        font-weight: bold;
+    }
+    .allskill {
+        display: flex;
+
+    }
+    .ff img{
+        height: 300px;
+    }
+    .ff {
+        border: 1px solid cornflowerblue;
+        margin-left: 10px;
+        border-radius: 8px;
+        padding: 10px;
+        text-align: center;
+        box-shadow: 0px 10px 20px rgb(73, 80, 94);
+
+    }
+    h2 {
+        color: chartreuse;
+    }
+    .all_re {
+        display: flex;
+    }
+    .rec {
+        border: 1px solid rgb(0, 0, 10);
+        margin-left: 20px;
+        border-radius: 10px;
+        padding: 10px;
+    }
+    span {
+        color: darkgray;
+        font-size: 30px;
+    }
